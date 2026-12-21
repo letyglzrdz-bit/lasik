@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://lasik.enlacevisual.com.mx/sitemap.xml
