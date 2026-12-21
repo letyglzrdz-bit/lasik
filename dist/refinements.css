@@ -75,13 +75,19 @@
 .image-close{position:absolute;top:0;right:4px;width:44px;height:44px;border:0;background:#fff;border-radius:50%;font-size:28px;color:#153b50}
 @media(max-width:1100px){.tech-panel{grid-template-columns:1fr 1fr}.tech-copy{padding:27px}.reviews-grid{gap:16px}.review-card{padding:23px}.review-person{flex-wrap:wrap}.review-person .google-mark{display:none}.payment-grid article{padding:25px;gap:16px}}
 @media(max-width:760px){
- .hero-image{object-position:100% top;height:490px;object-fit:cover}
- .hero-shade{background:linear-gradient(to bottom,rgba(8,40,78,.02) 0,rgba(8,40,78,.1) 210px,rgba(8,40,78,.92) 365px,#08284e 490px)}
- .hero-inner{padding-top:290px;padding-bottom:90px}
- .hero h1{font-size:44px;line-height:1.08}
- .hero-intro{font-size:18px}.hero-copy{font-size:16px}
- .hero-carousel-controls{bottom:20px;right:20px;font-size:13px;padding:0 3px;gap:0}
- .hero-carousel-controls button{width:44px;height:44px;font-size:24px}.hero-carousel-controls .play{font-size:12px}
+ .hero{min-height:0}
+ .hero-image{object-position:76% top;height:380px;object-fit:cover}
+ .hero-shade{background:linear-gradient(180deg,#08284e12 0,#08284e24 130px,#08284ee8 300px,#08284e 390px),linear-gradient(90deg,#08284ef2 0,#08284e99 38%,transparent 78%)}
+ .hero-inner{padding-top:30px;padding-bottom:82px}
+ .hero .eyebrow{position:relative;font-size:10px;letter-spacing:.12em;margin-bottom:20px;text-shadow:0 1px 8px #08284e}
+ .hero-intro{font-size:20px;line-height:1.4;max-width:55%;min-height:145px;margin-bottom:28px;text-shadow:0 2px 10px #08284e}
+ .hero h1{font-size:clamp(36px,10.5vw,52px);line-height:1.1;margin-bottom:22px;text-shadow:0 2px 18px #08284e90}
+ .hero-copy{font-size:16px}
+ .hero-carousel-controls{bottom:12px;right:18px;padding:0;gap:2px;background:transparent;border:0}
+ .hero-carousel-controls span{display:none}
+ .hero-carousel-controls button{width:44px;height:44px;font-size:23px;color:#08284e;background:radial-gradient(circle,#eaf5ff 0 14px,transparent 14.5px)}
+ .hero-carousel-controls button:hover{background:radial-gradient(circle,#bde8fa 0 14px,transparent 14.5px)}
+ .hero-carousel-controls .play{font-size:12px}
  .vision-comparison{border-radius:12px;margin-bottom:26px}.vision-comparison img{max-height:none}
  .image-hint{font-size:11px;padding:7px 10px;bottom:8px;right:8px}
  .error-grid article{display:block}.error-grid h3{font-size:23px}.error-grid p{font-size:16px}
