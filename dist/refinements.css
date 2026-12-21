@@ -1,0 +1,100 @@
+/* Approved imagery, expanded clinical content, reviews and payment options. */
+.hero-image{opacity:0;transition:opacity .8s ease;object-position:center}
+.hero-image.is-active{opacity:1}
+.hero-shade{background:linear-gradient(90deg,rgba(4,24,49,.55),rgba(4,29,64,.16) 56%,transparent 78%),linear-gradient(0deg,rgba(5,32,65,.35),transparent 40%)}
+.hero-inner{padding-bottom:90px}
+.hero h1 em{margin-left:.12em}
+.vision-possibilities{background:#edf6fc}
+.vision-possibilities .section-heading{align-items:center;margin-bottom:32px}
+.vision-possibilities h2{max-width:800px}
+.vision-possibilities .possibilities-intro{max-width:690px;color:var(--muted);margin:18px 0 0}
+.possibilities-figure{margin:0;border-radius:20px;overflow:hidden;background:#fff;border:1px solid #d8e6ef}
+.possibilities-picture{position:relative;display:block}
+.possibilities-picture img{display:block;width:100%;height:auto}
+.vision-label{position:absolute;left:26%;top:14px;max-width:23%;padding:7px 10px;border-radius:7px;background:#08294be8;color:white;font-size:14px;line-height:1.4;font-weight:600}
+.vision-label-clear{left:76%}
+.possibilities-figure figcaption{padding:15px 22px;color:var(--muted);font-size:14px;line-height:1.5}
+@media(max-width:760px){.vision-possibilities .section-heading{display:block}.vision-possibilities .section-heading>.button{margin-top:24px;font-size:15px}.vision-possibilities h2{font-size:33px}.possibilities-figure{border-radius:14px}.vision-label{left:52%;top:12px;max-width:45%;font-size:12px;padding:5px 8px}.vision-label-clear{top:calc(50% + 12px)}.possibilities-figure figcaption{font-size:13px;padding:14px 16px}}
+.hero-carousel-controls{position:absolute;right:max(40px,calc((100% - 1240px)/2));bottom:24px;display:flex;align-items:center;gap:8px;z-index:3;background:#08284ea6;border:1px solid #ffffff35;border-radius:32px;padding:4px 7px;font-size:14px}
+.hero-carousel-controls button{width:44px;height:44px;border:0;border-radius:50%;background:transparent;color:#fff;font-size:29px;line-height:1}
+.hero-carousel-controls button:hover{background:#ffffff24}
+.hero-carousel-controls .play{font-size:14px}
+.vision-comparison{margin:0 0 35px;background:#eaf4fc;border:1px solid #dce8f1;border-radius:20px;overflow:hidden}
+.image-open{display:block;position:relative;width:100%;padding:0;border:0;background:transparent;text-align:inherit;color:inherit;line-height:0}
+.image-open img{width:100%;height:auto;object-fit:contain}
+.vision-comparison img{max-height:700px;background:white}
+.image-hint{position:absolute;bottom:16px;right:16px;background:#08294bdd;border:1px solid #ffffff70;color:white;padding:9px 13px;line-height:1.3;font-size:13px;border-radius:20px}
+.error-grid article{display:block}
+.error-grid h3{margin:0 0 12px}
+.tech-panel{grid-template-columns:1.12fr 1fr;align-items:start;overflow:visible;min-height:770px}
+.tech-visual{border-radius:24px 0 0 24px;padding:0;background:#e6f1f8;align-self:stretch;justify-content:flex-start;gap:0;overflow:hidden}
+.visual-label{margin:24px;background:#fff;font-size:14px}
+#tech-art{width:100%;margin:auto 0}
+.visual-foot{font-size:13px;margin:24px}
+.tech-copy{padding:32px 34px}
+.tech-copy h3{font-size:37px}
+.tech-copy>p{font-size:16px;line-height:1.6}
+.tech-copy dl{margin:22px 0}
+.tech-copy dt{font-size:14px}
+.tech-copy dd{font-size:16px;line-height:1.55}
+.reviews{background:linear-gradient(120deg,#082449,#104777);color:#fff}
+.reviews .eyebrow,.reviews em{color:var(--cyan)}
+.reviews .section-heading{align-items:center;gap:45px}
+.reviews .section-heading>div{flex-shrink:1}
+.reviews .section-heading>div>p:last-child{color:#c5ddec;font-size:17px;margin:24px 0 0;max-width:650px}
+.rating-box{display:flex;flex-direction:column;flex:none;min-width:245px;border:1px solid #ffffff2b;border-radius:20px;padding:25px 30px;background:#ffffff06;line-height:1.6}
+.rating-title{display:flex;gap:9px;align-items:center;font-size:13px;letter-spacing:.13em;font-weight:700}
+.rating-box>strong{font-family:Manrope,sans-serif;font-size:50px;line-height:1.2;margin-top:12px}
+.rating-box strong small{font-size:21px;color:#a9ccdf;font-weight:400}
+.rating-box>small{font-size:12px;color:#c1d8e8}
+.rating-box>span:not(.rating-title):not(.review-stars){font-size:15px}
+.google-mark{width:24px;height:24px;stroke:none;flex:none}
+.reviews-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.review-card{background:#fff;color:var(--ink);border-radius:20px;padding:28px;display:flex;flex-direction:column;min-width:0}
+.review-person{display:flex;align-items:center;gap:11px}
+.review-avatar{display:grid;place-items:center;background:#e8f3fc;color:#1e69ae;width:42px;height:42px;border-radius:50%;font-size:14px;font-weight:700;flex:none}
+.review-person h3{font-size:17px;letter-spacing:-.015em;line-height:1.35;margin:0 0 4px}
+.review-person>div>span{color:var(--muted);font-size:12px;line-height:1.4;display:block}
+.review-person .google-mark{margin-left:auto;width:21px;height:21px}
+.review-stars{color:#d69b1a;font-size:22px;letter-spacing:2px;margin:20px 0 16px;line-height:1}
+.rating-box .review-stars{margin:13px 0}
+.review-card blockquote{margin:0 0 24px;font-size:16px;line-height:1.65;overflow:visible}
+.review-card .text-link{margin-top:auto;align-self:flex-start;font-size:14px}
+.reviews-note{font-size:13px;color:#bbd7e8;margin:26px 0 0}
+.payments{background:#f0f7fc}
+.payment-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-bottom:30px}
+.payment-grid article{display:flex;gap:22px;background:#fff;border:1px solid #dbe7f0;border-radius:18px;padding:32px}
+.payment-icon{width:54px;height:54px;flex:none;display:grid;place-items:center;background:#e7f3fb;border-radius:15px;color:#1465ad;font-weight:800;font-size:17px}
+.payment-grid h3{font-size:24px;line-height:1.3;margin:0 0 15px}
+.payment-grid p{font-size:17px;margin-bottom:12px}
+.payment-grid .payment-detail{font-size:14px;color:var(--muted);margin:0}
+.payments>.container>.button{font-size:16px}
+#image-dialog{padding:45px 12px 12px;border:0;border-radius:14px;max-width:95vw;max-height:94vh;background:#fff}
+#image-dialog::backdrop{background:#031529dc}
+#image-dialog img{max-height:82vh;width:auto;max-width:90vw;object-fit:contain;margin:auto}
+.image-close{position:absolute;top:0;right:4px;width:44px;height:44px;border:0;background:#fff;border-radius:50%;font-size:28px;color:#153b50}
+@media(max-width:1100px){.tech-panel{grid-template-columns:1fr 1fr}.tech-copy{padding:27px}.reviews-grid{gap:16px}.review-card{padding:23px}.review-person{flex-wrap:wrap}.review-person .google-mark{display:none}.payment-grid article{padding:25px;gap:16px}}
+@media(max-width:760px){
+ .hero-image{object-position:100% top;height:490px;object-fit:cover}
+ .hero-shade{background:linear-gradient(to bottom,rgba(8,40,78,.02) 0,rgba(8,40,78,.1) 210px,rgba(8,40,78,.92) 365px,#08284e 490px)}
+ .hero-inner{padding-top:290px;padding-bottom:90px}
+ .hero h1{font-size:44px;line-height:1.08}
+ .hero-intro{font-size:18px}.hero-copy{font-size:16px}
+ .hero-carousel-controls{bottom:20px;right:20px;font-size:13px;padding:0 3px;gap:0}
+ .hero-carousel-controls button{width:44px;height:44px;font-size:24px}.hero-carousel-controls .play{font-size:12px}
+ .vision-comparison{border-radius:12px;margin-bottom:26px}.vision-comparison img{max-height:none}
+ .image-hint{font-size:11px;padding:7px 10px;bottom:8px;right:8px}
+ .error-grid article{display:block}.error-grid h3{font-size:23px}.error-grid p{font-size:16px}
+ .tech-panel{grid-template-columns:1fr;min-height:0;overflow:hidden}
+ .tech-visual{height:auto;border-radius:17px 17px 0 0;padding:0;gap:0}
+ .visual-label{font-size:12px;margin:17px}.visual-foot{margin:15px;font-size:12px}
+ #tech-art{margin:0}.tech-copy{min-height:0;padding:25px 23px}
+ .tech-copy h3{font-size:33px}.tech-copy dd,.tech-copy>p{font-size:16px}
+ .reviews .section-heading{display:block}.reviews .section-heading>div>p:last-child{font-size:16px}
+ .rating-box{margin-top:28px;min-width:0;padding:22px 25px}.rating-box>strong{font-size:44px}
+ .reviews-grid{grid-template-columns:1fr;gap:18px}.review-card{padding:25px}.review-person{flex-wrap:nowrap}.review-person .google-mark{display:block}
+ .review-card blockquote{font-size:16px}.review-person h3{font-size:18px}.review-person>div>span{font-size:13px}
+ .payment-grid{grid-template-columns:1fr;gap:18px}.payment-grid article{padding:24px;gap:16px}.payment-icon{width:44px;height:44px;font-size:14px;border-radius:12px}
+ .payment-grid h3{font-size:22px}.payment-grid p{font-size:16px}.payment-grid .payment-detail{font-size:14px}
+}
+@media(prefers-reduced-motion:reduce){.hero-image{transition:none}}

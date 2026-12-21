@@ -1,0 +1,26 @@
+{
+  "verified": "2026-12-21",
+  "source": "Google Maps Enlace Visual, place ID ChIJY0Lrrln_0YUROIZpC_OziiI; full reviews expanded in browser",
+  "rating": 4.9,
+  "count": 410,
+  "reviews": [
+    {
+      "name": "Fernanda Dell'Aria",
+      "procedure": "PRK",
+      "text": "Solicité información desde el extranjero para coordinar mi valoración y posible tratamiento cuando estuviera en Ciudad de México de visita. Al determinar que sí era candidata para cirugía PRK, ellos agilizaron el proceso y los tiempos para poder realizarlos durante mi estancia en la ciudad. Es un lugar amigable y de confianza. Los recomiendo ampliamente.",
+      "stars": 5
+    },
+    {
+      "name": "Kevin Linares",
+      "procedure": "LASIK",
+      "text": "Muy buena experiencia, tanto en explicación de procesos, hasta en el seguimiento post operatorio, en mi caso acudí para cirugía de lasik y todo salio bien y con muy buen seguimiento después de la operación",
+      "stars": 5
+    },
+    {
+      "name": "Sandra Velázquez",
+      "procedure": "LASIK",
+      "text": "Me realicé mi operación Lasik en noviembre del año pasado y los resultados fueron satisfactorios. El personal que atiende es muy amable y brindan la atención necesaria para aclarar cualquier duda que tengas durante tus citas pre y postoperatorias. Si recomiendo este lugar.",
+      "stars": 5
+    }
+  ]
+}
